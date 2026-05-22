@@ -1,0 +1,16 @@
+# Optional — only if you need BERT, notebooks, or explainability
+# Install after core: pip install -r requirements-optional.txt
+
+# Jupyter (notebooks/training.ipynb)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+psutil>=5.9.0
+
+# Transformers / DistilBERT (--train-bert)
+transformers>=4.35.0
+torch>=2.0.0
+datasets>=2.14.0
+
+# Explainability (src/explain.py)
+shap>=0.43.0
+lime>=0.2.0.1

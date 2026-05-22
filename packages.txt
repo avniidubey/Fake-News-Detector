@@ -1,0 +1,2 @@
+# Streamlit Cloud system dependencies (if wordcloud needs extra libs on Linux)
+# Usually empty; add OS packages here if deployment fails
